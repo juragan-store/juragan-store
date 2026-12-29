@@ -2,17 +2,28 @@ window.JURAGAN_CONFIG = {
   brand: {
     name: "JURAGAN STORE",
     shortName: "JS",
-    tag: "Chip Store 24/7",
-    qrTitle: "QRIS JURAGAN STORE",
-    qrCenter: "JS",
-    qrFooter: "NMID: ID1026340098123 • JURAGAN STORE",
-    qrOfficialLabel: "JURAGAN STORE OFFICIAL QR"
+    tag: "Chip Store 24/7"
+  },
+  qris: {
+    image: "assets/images/qris-juragan-store.png",
+    downloadName: "QRIS-JURAGAN-STORE.png",
+    merchantName: "STORE, DIGITAL & KREATIF",
+    nmid: "ID1026601437159"
   },
   wa: {
     number: "6282375570067",
     display: "0823-7557-0067",
     csText: "Halo Admin Juragan Store, saya ingin bertanya seputar Top Up / Transaksi.",
     bongkarText: "Halo Admin Juragan Store, saya ingin konfirmasi Bongkar Chip."
+  },
+  telegram: {
+    enabled: true,
+    // Mode "webhook" (direkomendasikan): kirim ke backend relay agar BOT_TOKEN aman.
+    // Mode "direct" (hanya untuk testing pribadi): kirim langsung ke Telegram Bot API.
+    mode: "webhook",
+    webhookUrl: "http://localhost:3001/api/notify",
+    botToken: "",
+    chatId: ""
   },
   storageKey: "juragan_store_transactions_v1",
   gamesMeta: {
@@ -35,10 +46,10 @@ window.JURAGAN_CONFIG = {
   },
   paymentMethods: [
     { id: "QRIS", name: "QRIS All Payment", sub: "Scan semua e-wallet & bank" },
-    { id: "DANA", name: "DANA", sub: "Verifikasi instan" },
-    { id: "OVO", name: "OVO", sub: "Verifikasi instan" },
-    { id: "GoPay", name: "GoPay", sub: "Verifikasi instan" },
-    { id: "ShopeePay", name: "ShopeePay", sub: "Verifikasi instan" },
+    { id: "DANA", name: "DANA", sub: "Verifikasi via Admin WA" },
+    { id: "OVO", name: "OVO", sub: "Verifikasi via Admin WA" },
+    { id: "GoPay", name: "GoPay", sub: "Verifikasi via Admin WA" },
+    { id: "ShopeePay", name: "ShopeePay", sub: "Verifikasi via Admin WA" },
     { id: "BCA", name: "Transfer Bank", sub: "BCA / BRI / Mandiri" }
   ]
 };
